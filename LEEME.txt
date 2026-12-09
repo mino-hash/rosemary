@@ -1,0 +1,2 @@
+Sube index.html y la carpeta img a la raiz de tu repositorio de GitHub.
+Luego: Settings > Pages > Source: Deploy from a branch > main / (root) > Save.
