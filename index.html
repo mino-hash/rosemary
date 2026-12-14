@@ -52,7 +52,7 @@ nav a:hover{color:var(--verde)}
 .pname{mix-blend-mode:multiply;width:230px;border-radius:12px;margin-bottom:6px}
 .tag{font-family:Alegreya,serif;font-size:1.35rem;color:var(--verde);font-weight:700;margin-bottom:10px}
 .price{font:700 1.7rem Alegreya,serif;color:var(--vino);margin:16px 0}
-.price small{font:600 .9rem Nunito;color:var(--tinta)}
+.price del{font:600 1.1rem Nunito,sans-serif;color:#9a9094;text-decoration:line-through;margin-right:8px}
 details{border:1px solid #d9ceb0;border-radius:14px;padding:12px 16px;margin-top:10px;background:var(--beige)}
 summary{font-weight:700;cursor:pointer;color:var(--vino)}
 details p,details ul{margin-top:8px;font-size:.96rem}
@@ -170,7 +170,7 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
    <img class="pname" src="img/logo-romeria.jpg" alt="Romería">
    <p class="tag">Naturaleza viva en cada gota.</p>
    <p><b>Aceite corporal:</b> formulación oleosa botánica de textura ligera y rápida absorción, elaborada con infusión de romero, aceite vegetal y aroma herbal relajante. Pensada para masajear. Contenido neto: 30 mL.</p>
-   <p class="price">$15.900 <small>COP</small></p>
+  <p class="price"><del>$20.000</del> $13.900 <small>COP</small></p>
    <button class="btn add" data-id="romeria">Agregar al carrito</button>
    <details><summary>Instrucciones de uso</summary>
     <p>Aplica una pequeña cantidad sobre la piel limpia y seca y masajea suavemente hasta su absorción.</p>
@@ -237,8 +237,8 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
 <script>
 var PRODUCTS={
  thermia:{name:"Thermia – Bolsa térmica de semillas",price:25000,img:"img/thermia-1.jpg"},
- romeria:{name:"Romería – Aceite corporal 30 mL",price:12000,img:"img/romeria-2.jpg"}
-};
+romeria:{name:"Romería – Aceite corporal 30 mL",price:13900,img:"img/romeria-2.jpg"
+        }
 var WA="573243854476",MAIL="byrosemary.lia@gmail.com";
 var cart={};
 try{cart=JSON.parse(localStorage.getItem("rosemary-cart")||"{}")}catch(e){cart={}}
