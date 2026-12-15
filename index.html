@@ -52,8 +52,8 @@ nav a:hover{color:var(--verde)}
 .pname{mix-blend-mode:multiply;width:230px;border-radius:12px;margin-bottom:6px}
 .tag{font-family:Alegreya,serif;font-size:1.35rem;color:var(--verde);font-weight:700;margin-bottom:10px}
 .price{font:700 1.7rem Alegreya,serif;color:var(--vino);margin:16px 0}
+.price small{font:600 .9rem Nunito;color:var(--tinta)}
 .price del{font:600 1.1rem Nunito,sans-serif;color:#9a9094;text-decoration:line-through;margin-right:8px}
- .price small{font:600 .9rem Nunito;color:var(--tinta)}
 details{border:1px solid #d9ceb0;border-radius:14px;padding:12px 16px;margin-top:10px;background:var(--beige)}
 summary{font-weight:700;cursor:pointer;color:var(--vino)}
 details p,details ul{margin-top:8px;font-size:.96rem}
@@ -92,7 +92,16 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
 .send .wbtn{background:#1f9d4d}
 .send [disabled]{opacity:.45;pointer-events:none}
 .note{font-size:.8rem;color:#6d5d64;margin-top:6px}
+.promo{background:#1F4D3A;color:#f6efdc;background-image:radial-gradient(circle,rgba(255,255,255,.22) 2px,transparent 2.5px),radial-gradient(circle,rgba(255,255,255,.14) 1.5px,transparent 2px);background-size:90px 90px,57px 57px;background-position:0 0,30px 40px;border-top:6px solid #C9A24B;border-bottom:6px solid #C9A24B}
+.promo h2{color:#fff}.promo .kicker{font:700 1.15rem Alegreya,serif;color:#E9C46A;letter-spacing:.04em;margin-bottom:8px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:14px}
+.pgrid p{margin-bottom:12px}.deal{font-size:1.2rem}.deal b{font:700 2.1rem Alegreya,serif;color:#E9C46A;display:block}
+.was{font-size:.9rem;color:#cfc7b3}.was del{color:#cfc7b3}
+.btn.gold{background:#C9A24B;color:#2b1a24;margin-top:8px}.btn.gold:hover{background:#E9C46A}
+.pimgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pimgs img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;border-radius:18px;border:3px solid #E9C46A}
 @media(max-width:800px){
+ .pgrid{grid-template-columns:1fr}
  nav a.hide{display:none}
  .hero .wrap,.prod,.about .box{grid-template-columns:1fr}
  .prod.flip .gal{order:0}
@@ -107,6 +116,7 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
 <header><div class="wrap">
  <a class="brand" href="#inicio">Rosemary</a>
  <nav>
+  <a class="hide" href="#promo">Promoción</a>
   <a class="hide" href="#productos">Productos</a>
   <a class="hide" href="#por-que">Por qué elegirnos</a>
   <a class="hide" href="#faq">Preguntas</a>
@@ -123,8 +133,24 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
   <p>Una bolsa térmica de semillas y un aceite corporal de romero, hechos en Cali para acompañar tus momentos de descanso.</p>
   <a class="btn" href="#productos">Ver productos</a><a class="btn alt" href="#contacto">Escríbenos</a>
  </div>
- <div class="photo"><img src="img/romeria-2.jpg" alt="Frasco de aceite Romería entre plantas y musgo"></div>
+ <div class="photo"><img src="img/aceite-2.jpg" alt="Frasco de aceite Romería con coco, romero y lavanda"></div>
 </div></div>
+
+<section class="promo" id="promo"><div class="wrap">
+ <p class="kicker">🎄 ¡GRAN PROMOCIÓN DE LANZAMIENTO! 🎄</p>
+ <h2>¡Esta Navidad consiéntete con Rosemary!</h2>
+ <div class="pgrid">
+  <div>
+   <p>Por motivo de nuestro lanzamiento, queremos que conozcas y disfrutes nuestros productos con un precio especial.</p>
+   <p class="deal">✨ Llévate los dos productos por solo <b>$37.900 COP</b>.</p>
+   <p class="was">Thermia + Romería por separado: <del>$39.800</del></p>
+   <p>Una oportunidad especial para descubrir Rosemary, disfrutar de sus beneficios y regalar bienestar en esta temporada.</p>
+   <p><b>¡Aprovecha nuestra promoción especial de lanzamiento! 💚</b></p>
+   <button class="btn gold add" data-id="combo">Agregar promoción al carrito</button>
+  </div>
+  <div class="pimgs"><img src="img/promo-1.jpg" alt="Caja de regalo Rosemary con Thermia y aceite Romería"><img src="img/promo-2.jpg" alt="Combo Thermia y Romería dentro de la caja"></div>
+ </div>
+</div></section>
 
 <section class="products" id="productos"><div class="wrap">
  <h2>Nuestros productos</h2>
@@ -143,7 +169,7 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
    <img class="pname" src="img/logo-thermia.jpg" alt="Thermia">
    <p class="tag">Calor natural que suelta la tensión.</p>
    <p><b>Bolsa térmica de semillas:</b> cojín textil de algodón reutilizable, relleno de semillas y plantas aromáticas secas (alpiste, linaza, romero y manzanilla). Sirve para aplicar calor (o frío) de forma localizada y aliviar la tensión muscular.</p>
-   <p class="price"><del>$28.000</del> $21.900 <small>COP</small></p>
+   <p class="price"><del>$28.000</del> $23.900 <small>COP</small></p>
    <button class="btn add" data-id="thermia">Agregar al carrito</button>
    <details><summary>Instrucciones de uso</summary>
     <ul>
@@ -159,19 +185,18 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
 
  <div class="prod flip" id="romeria">
   <div class="gal">
-   <div class="main"><img id="m-romeria" src="img/romeria-2.jpg" alt="Frasco de aceite Romería sobre plantas"></div>
+   <div class="main"><img id="m-romeria" src="img/aceite-2.jpg" alt="Frasco de aceite Romería"></div>
    <div class="thumbs" data-target="m-romeria">
-    <button aria-current="true" data-src="img/romeria-2.jpg" aria-label="Foto 1 de Romería"><img src="img/romeria-2.jpg" alt=""></button>
-    <button data-src="img/romeria-1.jpg" aria-label="Foto 2 de Romería"><img src="img/romeria-1.jpg" alt=""></button>
-     <button data-src="img/romeria-frasco.jpg" aria-label="Frasco con etiqueta"><img src="img/romeria-frasco.jpg" alt=""></button>
-    
+    <button aria-current="true" data-src="img/aceite-2.jpg" aria-label="Foto 1 de Romería"><img src="img/aceite-2.jpg" alt=""></button>
+    <button data-src="img/aceite-1.jpg" aria-label="Foto 2 de Romería"><img src="img/aceite-1.jpg" alt=""></button>
+    <button data-src="img/aceite-3.jpg" aria-label="Foto 3 de Romería"><img src="img/aceite-3.jpg" alt=""></button>
    </div>
   </div>
   <div>
    <img class="pname" src="img/logo-romeria.jpg" alt="Romería">
    <p class="tag">Naturaleza viva en cada gota.</p>
    <p><b>Aceite corporal:</b> formulación oleosa botánica de textura ligera y rápida absorción, elaborada con infusión de romero, aceite vegetal y aroma herbal relajante. Pensada para masajear. Contenido neto: 30 mL.</p>
-  <p class="price"><del>$20.000</del> $13.900 <small>COP</small></p>
+   <p class="price"><del>$20.000</del> $15.900 <small>COP</small></p>
    <button class="btn add" data-id="romeria">Agregar al carrito</button>
    <details><summary>Instrucciones de uso</summary>
     <p>Aplica una pequeña cantidad sobre la piel limpia y seca y masajea suavemente hasta su absorción.</p>
@@ -206,7 +231,7 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
  <img src="img/logo-rosemary.jpg" alt="Rosemary">
  <div>
   <h2>Sobre el proyecto</h2>
-  <p>Rosemary es una iniciativa de emprendimiento en desarrollo que hace parte de Alquimia — Versión 33, correspondiente al segundo semestre de 2026 en la Univercidad del Valle. Nace como una propuesta enfocada en el bienestar y el cuidado personal a partir de recursos botánicos y termoterapia, integrando el aceite corporal y la bolsa térmica de semillas Thermia. </p>
+  <p>Rosemary es una iniciativa de emprendimiento en desarrollo que hace parte de Alquimia — Versión 33, correspondiente al segundo semestre de 2026 en la Universidad del Valle. Nace como una propuesta enfocada en el bienestar y el cuidado personal a partir de recursos botánicos y termoterapia, integrando el aceite corporal y la bolsa térmica de semillas Thermia.</p>
  </div>
 </div></div></section>
 </main>
@@ -236,10 +261,21 @@ aside input,aside textarea{width:100%;padding:9px 12px;border:1px solid #cdbf9b;
 </aside>
 
 <script>
+document.querySelectorAll(".thumbs").forEach(function(g){
+ g.onclick=function(e){
+  var b=e.target.closest("button");if(!b)return;
+  $(g.dataset.target).src=b.dataset.src;
+  g.querySelectorAll("button").forEach(function(x){x.removeAttribute("aria-current")});
+  b.setAttribute("aria-current","true");
+ };
+});
+</script>
+<script>
 var PRODUCTS={
- thermia:{name:"Thermia – Bolsa térmica de semillas",price:21900,img:"img/thermia-1.jpg"},
-romeria:{name:"Romería – Aceite corporal 30 mL",price:13900,img:"img/romeria-2.jpg"
-        }
+ thermia:{name:"Thermia – Bolsa térmica de semillas",price:23900,img:"img/thermia-1.jpg"},
+ romeria:{name:"Romería – Aceite corporal 30 mL",price:15900,img:"img/aceite-2.jpg"},
+ combo:{name:"Promo Navidad – Thermia + Romería",price:37900,img:"img/promo-2.jpg"}
+};
 var WA="573243854476",MAIL="byrosemary.lia@gmail.com";
 var cart={};
 try{cart=JSON.parse(localStorage.getItem("rosemary-cart")||"{}")}catch(e){cart={}}
@@ -300,14 +336,6 @@ $("items").onclick=function(e){
  if(a==="x"||!cart[id])delete cart[id];
  render();
 };
-document.querySelectorAll(".thumbs").forEach(function(g){
- g.onclick=function(e){
-  var b=e.target.closest("button");if(!b)return;
-  $(g.dataset.target).src=b.dataset.src;
-  g.querySelectorAll("button").forEach(function(x){x.removeAttribute("aria-current")});
-  b.setAttribute("aria-current","true");
- };
-});
 render();
 </script>
 </body>
